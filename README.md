@@ -1,4 +1,4 @@
-# DeepSeek Flash 协作
+# Codex DeepSeek Bridge
 
 让 Codex 通过 DeepSeek Harness 把重复、可独立核验的语义工作交给 Flash。适合批量归类、摘取原文证据、短改写和测试草稿。检索与统计优先用本地脚本，复杂判断和最终验收由 Codex 负责。
 
@@ -11,7 +11,7 @@
 将仓库作为一个 Codex 技能目录使用。若要安装到个人技能目录，可在 PowerShell 中运行以下命令，然后重新打开 Codex。
 
 ~~~powershell
-git clone https://github.com/BAIJIXXX/deepseek-flash.git "$HOME/.codex/skills/deepseek-flash"
+git clone https://github.com/BAIJIXXX/codex-deepseek-bridge.git "$HOME/.codex/skills/deepseek-flash"
 ~~~
 
 示例请求
